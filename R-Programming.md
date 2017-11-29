@@ -6,7 +6,7 @@
 
 4. Conditional and Iterative Operations
 
-5. R Objects and Classes
+5. Object Oriented Programming using R
 
 6. Querying, Filtering, and Summarizing
 
